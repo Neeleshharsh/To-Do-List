@@ -1,0 +1,73 @@
+
+body{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    position: fixed;
+    padding: 10px 40px;
+    border: 2px solid rgb(199, 199, 199);
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+h1{
+    background-color: rgb(251, 201, 95);
+    display: flex;
+    justify-content: center;
+}
+.task_box{
+    display: flex;
+}
+
+#new_task{
+    font-size: 18px;
+    border: none;
+    padding: 5px;
+    outline: none;
+    background-color: rgb(207, 228, 247);
+}
+
+#add_btn{
+    outline: none;
+    font-size: 18px;
+    border: none;
+    margin: 0;
+    padding: 5px;
+    background-color: rgb(252, 213, 163);
+}
+
+#add_btn:hover{
+    background-color: rgb(240, 191, 99);
+}
+
+.task{
+    font-size: 16px;
+    padding: 3px;
+}
+
+li{
+    font-size: 25px;
+    padding: 5px;
+}
+
+.edits{
+    font-size: 18px;
+    padding: 0 8px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(255, 227, 185);
+}
+
+.edits:hover{
+    background-color: rgb(252, 200, 122);
+}
+
+
+.done{
+    text-decoration: line-through;
+    color: rgb(255, 190, 126);
+}
